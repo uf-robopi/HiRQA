@@ -67,17 +67,18 @@ python single_image_inference.py --img_path /path/to/image  --model HiRQA --ckpt
 ## Citation
 
 ```bibtex
-@misc{ramesh2025hirqahierarchicalrankingquality,
-      title={HiRQA: Hierarchical Ranking and Quality Alignment for Opinion-Unaware Image Quality Assessment}, 
-      author={Vaishnav Ramesh and Haining Wang and Md Jahidul Islam},
-      journal={Machine Vision and Applications},
-      year={2026},
-      volume = {37},
-      number = {5},
-      pages = {110},
-      doi = {10.1007/s00138-026-01845-6},
-      url = {https://doi.org/10.1007/s00138-026-01845-6}, 
-     }
+@article{ramesh2026hirqa,
+    title={Hirqa: Hierarchical ranking and quality alignment for opinion-unaware image quality assessment},
+    author={Ramesh, Vaishnav and Wang, Haining and Islam, Md Jahidul},
+    journal={Machine Vision and Applications},
+    volume={37},
+    number={5},
+    pages={110},
+    year={2026},
+    publisher={Springer},
+    doi = {10.1007/s00138-026-01845-6},
+    url = {https://doi.org/10.1007/s00138-026-01845-6}, 
+  }
 ```
 
 ---
